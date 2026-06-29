@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("F:\XboxGames\.vscode\wellington-portifoli\imagem.html\fundo.jpeg");
+    background-size: cover;       /* cobre toda a tela */
+    background-position: center;  /* centraliza a imagem */
+    background-repeat: no-repeat; /* evita repetição */
+    background-attachment: fixed; /* efeito de fundo fixo */
+}
+
+
+header {
+    background: #f7d17f;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: rgb(16, 110, 16);
+}
+
+section {
+    padding: 120px 40px;
+    min-height: 100vh;
+}
+
